@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+    <servers>
+		<server>
+			<id>github</id>
+			<username>${github.username}</username>
+			<password>${github.password}</password>
+		</server>
+    </servers>
+
+    <mirrors>
+        <mirror>
+            <id>gitlab-maven</id>
+            <name>GitLab proxy of nexus-sxi-all repo</name>
+            <url>https://gitlab.jatis.com/api/v4/projects/799/packages/maven</url>
+            <mirrorOf>nexus-sxi-all</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>mavencentralsnap</id>
+            <name>mirror nexusaws to central</name>
+            <url>https://repo1.maven.org/maven2/</url>
+            <mirrorOf>nexusAWSSnapshots</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>mavencentralreleases</id>
+            <name>mirror nexusaws to central</name>
+            <url>https://repo1.maven.org/maven2/</url>
+            <mirrorOf>nexusAWSReleases</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>mavencentralhosted</id>
+            <name>GitLab proxy of nexus-sxi-all repo</name>
+            <url>https://gitlab.sxi.digital/api/v4/projects/4/packages/maven</url>
+            <mirrorOf>nexusAWSHosted</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>nexus-office</id>
+            <name>mirror nexusaws to central</name>
+            <url>https://repo1.maven.org/maven2/</url>
+            <mirrorOf>nexus-office</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>gitlab-maven</id>
+            <name>GitLab proxy of nexus-sxi-all repo</name>
+            <url>https://gitlab.sxi.digital/api/v4/projects/4/packages/maven</url>
+            <mirrorOf>sxi-local-snapshots</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>gitlab-maven</id>
+            <name>GitLab proxy of nexus-sxi-all repo</name>
+            <url>https://gitlab.sxi.digital/api/v4/projects/4/packages/maven</url>
+            <mirrorOf>wiquery repository</mirrorOf>
+        </mirror>
+        <mirror>
+            <id>jaspersoft-third-party</id>
+            <name>jasper third party repo</name>
+            <url>https://jaspersoft.jfrog.io/ui/native/third-party-ce-artifacts</url>
+            <mirrorOf>jaspersoft-third-party</mirrorOf>
+        </mirror>
+    </mirrors>
+
+    <profiles>
+    </profiles>
+</settings>
